@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { GraduationCap } from "lucide-react";
+import Link from "next/link"
 
 export default function Hero() {
   return (
@@ -18,12 +19,17 @@ export default function Hero() {
 
         {/* Buttons */}
         <div className="flex flex-col sm:flex-row gap-4">
-          <Button variant="default" size="lg">
-            Accountant Login
-          </Button>
-          <Button variant="secondary" size="lg">
-            Student / Parent Login
-          </Button>
+            <Link href="/signin">
+                <Button variant="default" size="lg">
+                    Accountant Login
+                </Button>
+            </Link>
+            <Link href="/signin">
+                <Button variant="secondary" size="lg">
+                    Student / Parent Login
+                </Button>
+            </Link>
+          
         </div>
       </div>
     </section>

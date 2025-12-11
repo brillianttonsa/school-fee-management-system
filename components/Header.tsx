@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import {GraduationCap} from "lucide-react"
+import Link from "next/link";
 
 export default function Header(){
     return (
@@ -9,7 +10,10 @@ export default function Header(){
                 <span className="hidden sm:block sm:text-xl font-bold">EduManager</span>
             </div>
             <div>
-                <Button variant={"success"}>Sign In</Button>
+                <Link href="/signin">
+                    <Button variant={"success"}>Sign In</Button>
+                </Link>
+                
             </div>
         </header>
     )
